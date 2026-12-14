@@ -36,3 +36,5 @@ def thanh_toan(tien_khach_dua):
 
 if __name__ == "__main__":
     print("Đặt món căng tin")
+    print("Thêm M01 (2):", them_vao_gio("M01", 2))
+    print("Thêm M01 (20 - vượt tồn):", them_vao_gio("M01", 20))
