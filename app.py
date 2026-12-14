@@ -68,7 +68,8 @@ def thanh_toan(tien_khach_dua):
 
 if __name__ == "__main__":
     print("Đặt món căng tin")
-    print("Giỏ trống:", xem_gio_hang())
+    print("Thanh toán khi giỏ trống:", thanh_toan(100000))
     them_vao_gio("M01", 2)
-    them_vao_gio("M03", 3)
-    print("Tổng tiền món:", xem_gio_hang())
+    print("Thanh toán thiếu tiền:", thanh_toan(10000))
+    print("Tiền thừa:", thanh_toan(50000))
+    print("Còn lại M01:", mon[0]["con_lai"], "| Giỏ sau thanh toán:", gio_hang)
